@@ -1,4 +1,4 @@
-[app]
+
 title = Phone Monitor
 package.name = phonemonitor
 package.domain = org.test
